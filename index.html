@@ -245,7 +245,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 </style>
 <section class="band pale" id="open">
   <div class="wrap">
-    <h2 class="rv">ארבע תשובות בכתב, לפני שקל ראשון</h2>
+    <h2 class="rv">חמש תשובות בכתב, לפני שקל ראשון</h2>
     <p class="lead rv">אלה השאלות שמכריעות אם יש עסק. שנו את התשובות וראו מה קורה לרמזור.</p>
     <div class="sim">
       <div class="qs" id="qs"></div>
@@ -273,19 +273,20 @@ input[type=range]{width:100%;height:44px;accent-color:var(--red);margin:0;cursor
 .reset{border:0;background:none;text-decoration:underline;font-weight:700;padding:10px 0;min-height:44px}
 .pilot{display:flex;flex-wrap:wrap;align-items:center;gap:12px 40px;background:var(--sun);border-radius:20px;padding:clamp(22px,3vw,36px);margin-top:clamp(40px,5vw,60px)}
 .pilot b{font-size:clamp(25px,5vw,60px);font-weight:900;line-height:1;white-space:nowrap}
-@media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}}@media(max-width:520px){.cb{gap:2px}.cb button:not(:nth-child(4n+1)):not([aria-pressed=true]) em{display:none}}
+@media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}}@media(max-width:520px){.cb{gap:2px}.cb button:not(:nth-child(4n+2)):not([aria-pressed=true]) em{display:none}}
 </style>
 <section class="band" id="money">
   <div class="wrap">
     <h2 class="rv">כמה רכבים צריך כדי שזה יעבוד</h2>
-    <p class="lead rv">בין 13 ל-17 רכבים, שהם כ-310 עד 410 משפחות בשנה, מכסים את ההוצאות. הטווח תלוי בעיקר בעלות הביטוח: 29,000 או 39,000 ש"ח עלות ישירה לרכב. רווח סביר מתחיל ב-16-17 רכבים בתרחיש הנמוך, וב-22-23 בתרחיש הגבוה.</p>
+    <p class="lead rv">במחיר של 100 ש"ח לשעה צריך כ-34 רכבים וכ-810 משפחות בשנה כדי לכסות את ההוצאות. במחיר של 120 ש"ח מספיקים כ-23 רכבים וכ-550 משפחות, והמשפחה עדיין משלמת כ-4,000 ש"ח כולל מע"מ. הזיזו ובדקו.</p>
     <div class="calc">
       <div>
-        <div class="sl"><label for="n"><span>רכבים בצי</span><output id="on"></output></label><input type="range" id="n" min="6" max="32" value="13"></div>
+        <div class="sl"><label for="n"><span>רכבים בצי</span><output id="on"></output></label><input type="range" id="n" min="8" max="60" step="2" value="34"></div>
         <div class="sl"><label for="h"><span>שעות השכרה לרכב בשנה</span><output id="oh"></output></label><input type="range" id="h" min="400" max="1000" step="10" value="670"></div>
         <div class="sl"><label for="p"><span>מחיר לשעה, לפני מע"מ</span><output id="op"></output></label><input type="range" id="p" min="80" max="140" step="5" value="100"></div>
-        <div class="sl"><label for="d"><span>עלות ישירה לרכב בשנה</span><output id="od"></output></label><input type="range" id="d" min="25000" max="50000" step="1000" value="29000"></div>
-        <div class="op" id="scn"><button data-d="29000" aria-pressed="true">תרחיש נמוך: 29,000</button><button data-d="39000" aria-pressed="false">תרחיש גבוה: 39,000</button></div>
+        <div class="sl"><label for="d"><span>עלות ישירה לרכב בשנה</span><output id="od"></output></label><input type="range" id="d" min="25000" max="60000" step="1000" value="42000"></div>
+        <div class="op" id="scn"><button data-d="30000">נמוך</button><button data-d="42000">בסיס</button><button data-d="54000">גבוה</button></div>
+        <div class="sl" style="margin-top:26px"><label for="o"><span>תקורה בשנה</span><output id="oo"></output></label><input type="range" id="o" min="400000" max="1000000" step="10000" value="850000"></div>
         <button class="reset" id="reset">חזרה להנחות הבסיס</button>
       </div>
       <div>
@@ -295,8 +296,11 @@ input[type=range]{width:100%;height:44px;accent-color:var(--red);margin:0;cursor
         <p class="src">רווח או הפסד שנתי לפי מספר רכבים. לפני מימון ומס.</p>
       </div>
     </div>
-    <p class="src">הנחות: הכנסה של כ-67,000 ש"ח לרכב בשנה, לפי 670 שעות. עלות ישירה של כ-29,000 ש"ח: פחת 8,000, ביטוח 12,500, אחזקה וצמיגים 5,500, ניקיון ובדיקות 2,000, הסבת דוושה 1,000. הביטוח הוא הסעיף הכי פחות ודאי, ולכן יש תרחיש גבוה. דלק לא כלול, כי ההורה מחזיר את הרכב באותה רמת דלק. תקורה של כ-475,000 ש"ח: מנהל, שני עובדים, מגרש, שיווק, תוכנה וראיית חשבון. בלאי עולה עם השעות, ולכן מעל 670 שעות הרווח מוצג גבוה מדי. לפני מע"מ, בלי החזר של עלות הפיילוט. הערכות ראשוניות שטעונות אימות.</p>
-    <div class="pilot rv"><b>500,000-750,000 ש"ח</b><p>עלות פיילוט של 12 חודשים. כולל הקמה וכיסוי של חלק מהתקורה. הטווח מתאים לצי קטן ולצוות מצומצם בשנה הראשונה, ותלוי גם בבחירה בין רכישה לליסינג.</p></div>
+    <style>.bd{margin-top:22px;border-top:2px solid var(--line)}.bd details{border-bottom:2px solid var(--line)}.bd summary{cursor:pointer;font-weight:800;font-size:20px;padding:16px 0}.bd table{border-collapse:collapse;width:100%;max-width:760px;margin-bottom:20px;font-size:16px}.bd th{text-align:start;font-weight:500;padding:9px 0}.bd td{text-align:end;padding:9px 0 9px 4px;font-variant-numeric:tabular-nums}.bd tr+tr{border-top:1px solid var(--line)}.bd tr:last-child th,.bd tr:last-child td{font-weight:800}.bd thead td{font-weight:700}</style>
+    <div class="bd"><details><summary>ממה מורכבת העלות לרכב</summary><table><thead><tr><th>ש"ח בשנה</th><td>נמוך</td><td>בסיס</td><td>גבוה</td></tr></thead><tbody><tr><th>פחת</th><td>8,000</td><td>10,000</td><td>12,000</td></tr><tr><th>ביטוח חובה</th><td>5,000</td><td>9,000</td><td>9,000</td></tr><tr><th>ביטוח מקיף</th><td>7,000</td><td>10,000</td><td>15,000</td></tr><tr><th>אחזקה וצמיגים</th><td>4,500</td><td>5,500</td><td>8,000</td></tr><tr><th>ניקיון ובדיקות</th><td>1,500</td><td>2,000</td><td>2,500</td></tr><tr><th>הסבת דוושה</th><td>1,000</td><td>1,000</td><td>1,500</td></tr><tr><th>אגרת רישוי וטסט</th><td>1,200</td><td>1,300</td><td>1,500</td></tr><tr><th>השתתפות עצמית בתאונות</th><td>1,000</td><td>2,200</td><td>3,500</td></tr><tr><th>סליקה</th><td>800</td><td>1,000</td><td>1,000</td></tr><tr><th>סך הכול</th><td>30,000</td><td>42,000</td><td>54,000</td></tr></tbody></table></details>
+    <details><summary>ממה מורכבת התקורה</summary><table><tbody><tr><th>שני עובדים, 10,000 ש"ח ברוטו לכל אחד</th><td>295,000</td></tr><tr><th>מנהל, 15,000 ש"ח ברוטו</th><td>220,000</td></tr><tr><th>מגרש, ארנונה, חשמל ושמירה</th><td>150,000</td></tr><tr><th>שיווק</th><td>70,000</td></tr><tr><th>תוכנה והזמנות</th><td>25,000</td></tr><tr><th>ראיית חשבון ומשפטי שוטף</th><td>35,000</td></tr><tr><th>ביטוח עסק וחבות מעבידים</th><td>15,000</td></tr><tr><th>בטיחות וניהול מקצועי</th><td>15,000</td></tr><tr><th>רזרבה</th><td>25,000</td></tr><tr><th>סך הכול</th><td>850,000</td></tr></tbody></table></details></div>
+    <p class="src">הנחות: 670 שעות השכרה לרכב בשנה, קצת יותר משעתיים ביום. רכב בן כ-3 שנים במחיר של כ-75,000 ש"ח. ביטוח החובה לפי תעריף הפול להשכרה קצרה. הביטוח המקיף הוא הסעיף הכי פחות ודאי. שכר כולל הפרשות מעסיק. דלק לא כלול, כי ההורה מחזיר את הרכב באותה רמת דלק. מעל 670 שעות נוספים 12 ש"ח בלאי לשעה. לפני מע"מ, מימון, מס והחזר של עלות הפיילוט. הערכות ראשוניות שטעונות אימות.</p>
+    <div class="pilot rv"><b>כ-800,000 ש"ח</b><p>פיילוט של 12 חודשים עם 8 רכבים ועם חברת השכרה שותפה, מנהל ועובד אחד. ברכישת הרכבים העלות עולה לכ-1.4 מיליון ש"ח, וחלק ממנה נשאר בערך הרכבים.</p></div>
   </div>
 </section>
 
@@ -351,6 +355,8 @@ footer{padding:36px max(5vw,20px) 60px;font-size:14.500px;color:var(--soft)}foot
     <li><a href="https://www.kolzchut.org.il/he/מבחן_נהיגה_מעשי_(טסט)_לרכב_פרטי">כל-זכות, מבחן נהיגה מעשי</a>: דרישת 28 השיעורים.</li>
     <li><a href="https://www.nevo.co.il/law_html/law01/999_850.htm">צו הפיקוח (הסעת סיור, הסעה מיוחדת והשכרת רכב), תשמ"ה-1985</a>, סעיפים 37 ו-47: מינימום 30 רכבים וסמכות הפטור.</li>
     <li><a href="https://fs.knesset.gov.il/25/law/25_ls2_7817991.pdf">הצעת חוק לתיקון פקודת התעבורה (מס' 140), יולי 2025</a>: מינימום 5 רכבים וגיל רכב עד 6 שנים.</li>
+    <li><a href="https://amotors.co.il/prices/hyundai/i20/2020">amotors, נובמבר 2026</a>: מחירי יונדאי i20 יד שנייה, 75,000 ש"ח לשנתון 2022.</li>
+    <li><a href="https://www.ceopro.co.il/ceo-fiscal-year-end-2026/">ceopro, 2026</a>: שיעורי הפרשות מעסיק.</li>
     <li><a href="https://bediuk.co.il/daily/%D7%9E%D7%97%D7%A9%D7%91%D7%95%D7%9F-%D7%91%D7%99%D7%98%D7%95%D7%97-%D7%97%D7%95%D7%91%D7%94/">מחשבון ביטוח חובה לפי תעריף הפול, 2026</a>: מקדם 2.5 להשכרה קצרה.</li>
     <li><a href="https://www.gov.il/he/service/application-license-renta-company-self-car-driving">משרד התחבורה, רישיון לחברות להשכרת רכב לנהיגה עצמית</a>.</li>
   </ul>
@@ -429,37 +435,41 @@ const Q=[
 ['היתר אחד, כמה רכבים?','האם היתר הדרכה יכול לחול על כמה רכבים או על צי שלם. גם התקנות וגם הנוהל מדברים על "רכב" אחד שלגביו מבוקש ההיתר, ולכן לא מובן מאליו שהתשובה חיובית. הגורם: רשות הרישוי.',['עוד לא יודעים','כן','לא']],
 ['תעודת ביטוח אחת, להשכרה ולהדרכה?','האם מבטח יוציא תעודת חובה שמציינת במפורש גם השכרה וגם הדרכה. בלי שתי המטרות בתעודה אין כיסוי. צריך גם מחיר: בתעריף הפול, רכב להשכרה קצרה משלם פי 2.5. הגורם: חברות הביטוח, אחרי תיקון הפוליסה.',['עוד לא יודעים','כן','לא']],
 ['כמה עולה ביטוח מקיף לרכבי לומדים?','מחיר אמיתי, בהצעה כתובה. הגורם: חברות הביטוח.',['עוד לא יודעים','בתוך התמחור','יקר מהתמחור']],
-['האם שעות עם הורה נספרות לטסט?','הכללים מדברים על 28 שיעורים לפחות אצל מורה מוסמך. נדרש גם מבחן פנימי. סימן מעודד: לפי דוח ביקורת של משרד התחבורה מ-2017, מפקח הרישוי יכול לתת פטור מלימוד בבית ספר לנהיגה למי שלומד בהיתר פרטי. צריך אישור שזה עדיין בתוקף ושהפטור כולל את השיעורים והמבחן. הגורם: רשות הרישוי.',['עוד לא יודעים','כן','לא']]];
-const A=[0,0,0,0];$('qs').innerHTML=Q.map((q,i)=>`<fieldset><legend>${q[0]}</legend><p>${q[1]}</p><div class="op">${q[2].map((o,j)=>`<button data-q="${i}" data-a="${j}" aria-pressed="${!j}">${o}</button>`).join('')}</div></fieldset>`).join('');
+['האם שעות עם הורה נספרות לטסט?','הכללים מדברים על 28 שיעורים לפחות אצל מורה מוסמך. נדרש גם מבחן פנימי. סימן מעודד: לפי דוח ביקורת של משרד התחבורה מ-2017, מפקח הרישוי יכול לתת פטור מלימוד בבית ספר לנהיגה למי שלומד בהיתר פרטי. צריך אישור שזה עדיין בתוקף ושהפטור כולל את השיעורים והמבחן. הגורם: רשות הרישוי.',['עוד לא יודעים','כן','לא']],
+['איך משכירים בלי 30 רכבים?','רישיון השכרה דורש היום בעלות על 30 רכבים לפחות. צריך שותף שכבר מחזיק ברישיון, או פטור כתוב. הגורם: המפקח על התעבורה, או חברת השכרה.',['עוד לא יודעים','יש פתרון','אין פתרון']]];
+const A=[0,0,0,0,0];$('qs').innerHTML=Q.map((q,i)=>`<fieldset><legend>${q[0]}</legend><p>${q[1]}</p><div class="op">${q[2].map((o,j)=>`<button data-q="${i}" data-a="${j}" aria-pressed="${!j}">${o}</button>`).join('')}</div></fieldset>`).join('');
 const light=()=>{let r;
  if(A[0]===2)r=['r','המודל נעצר','אם כל היתר קשור לרכב אחד, משפחה לא יכולה לעלות על כל רכב פנוי בצי. צריך מבנה אחר, למשל רכב קבוע לכל משפחה, ולבדוק אותו מחדש.'];
+ else if(A[4]===2)r=['r','אסור להשכיר','בלי רישיון, שותף או פטור אי אפשר להפעיל את השירות בתשלום. אפשרות אחרת היא לגייס הון ל-30 רכבים מהיום הראשון.'];
  else if(A[1]===2)r=['r','אין ביטוח, אין השכרה','בלי תעודה שמכסה גם השכרה וגם הדרכה, אסור להוציא רכב מהמגרש. נשאר לחפש מבנה שבו חברת השכרה קיימת היא המבוטחת.'];
  else if(A[3]===2)r=['r','החיסכון נעלם','28 שיעורים אצל מורה עולים כ-4,500-5,600 ש"ח. יחד עם 28 שעות אצלנו זה יקר יותר ממורה בלבד. נשאר רק מודל אחר: תרגול משלים, בשיתוף בית ספר לנהיגה.'];
- else if(A[2]===2)r=['y','מחשבים מחדש','כל תוספת לביטוח יורדת ישר מהתרומה. תוספת של 10,000 ש"ח לרכב בשנה מעלה את נקודת האיזון מ-13 ל-17 רכבים.'];
+ else if(A[2]===2)r=['y','מחשבים מחדש','כל תוספת לביטוח יורדת ישר מהתרומה. תוספת של 10,000 ש"ח לרכב בשנה מעבר להנחה בעמוד מעלה את נקודת האיזון מ-34 ל-57 רכבים, במחיר של 100 ש"ח לשעה.'];
  else if(A.includes(0))r=['y',A.some(Boolean)?'עוד לא':'אנחנו כאן היום','ממתינים לתשובות בכתב. עד אז בודקים, ולא משקיעים.'];
- else r=['g','אפשר לצאת לפיילוט','ארבע התשובות חיוביות. יוצאים לפיילוט של 12 חודשים, אחרי שתיקון הביטוח נכנס לתוקף.'];
+ else r=['g','אפשר לצאת לפיילוט','כל התשובות חיוביות. יוצאים לפיילוט של 12 חודשים, אחרי שתיקון הביטוח נכנס לתוקף.'];
  document.querySelectorAll('.lamps i').forEach(i=>i.classList.toggle('on',i.classList.contains(r[0])));$('lh').textContent=r[1];$('lp').textContent=r[2]};
 light();$('qs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;A[b.dataset.q]=+b.dataset.a;b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));light()});
 
 /* calculator */
-let DIR=29000;const OV=475000,prof=(n,h,p)=>n*(h*p-DIR)-OV;
-$('cb').innerHTML=Array.from({length:27},(_,i)=>`<button data-n="${i+6}"><i></i><em>${i+6}</em></button>`).join('');
-const calc=()=>{DIR=+$('d').value;$('od').textContent=fmt(DIR)+' ש"ח';$('scn').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.d===DIR));const n=+$('n').value,h=+$('h').value,p=+$('p').value,v=prof(n,h,p),c=h*p-DIR,be=c>0?Math.ceil(OV/c):null;
+let DIR=42000,OV=850000;const dir=h=>DIR+(h-670)*12,prof=(n,h,p)=>n*(h*p-dir(h))-OV;
+$('cb').innerHTML=Array.from({length:27},(_,i)=>`<button data-n="${i*2+8}"><i></i><em>${i*2+8}</em></button>`).join('');
+const calc=()=>{DIR=+$('d').value;OV=+$('o').value;$('oo').textContent=fmt(OV)+' ש"ח';$('od').textContent=fmt(DIR)+' ש"ח';$('scn').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.d===DIR));const n=+$('n').value,h=+$('h').value,p=+$('p').value,v=prof(n,h,p),c=h*p-dir(h),be=c>0?Math.ceil(OV/c):null;
  $('on').textContent=n;$('oh').textContent=h;$('op').textContent=p+' ש"ח';
  $('resl').textContent=v>=0?'רווח שנתי משוער':'הפסד שנתי משוער';$('res').textContent=Math.abs(v)>=500?fmt(Math.round(Math.abs(v)/1000)*1000)+' ש"ח':'מאוזן';$('res').className='res '+(v>=0?'pos':'neg');
- $('facts').innerHTML=`<span><b>${fmt(n*h/28)}</b> משפחות בשנה</span><span><b>${fmt(Math.round(n*h*p/1000)*1000)}</b> ש"ח הכנסה</span><span>איזון: <b>${be===null||be>99?'לא מגיעים':be+' רכבים'}</b></span>`;
- const vs=Array.from({length:27},(_,i)=>prof(i+6,h,p)),hi=Math.max(...vs,0),lo=Math.min(...vs,0),sc=100/((hi-lo)||1),z=hi*sc;$('zero').style.top=z*2.3+'px';
- $('cb').querySelectorAll('button').forEach((b,i)=>{const w=vs[i],el=b.firstChild;el.style.top=(w>=0?z-w*sc:z)+'%';el.style.height=Math.max(Math.abs(w)*sc,.8)+'%';b.className=w>=0?'p':'';b.setAttribute('aria-pressed',i+6===n);b.setAttribute('aria-label',`${i+6} רכבים, ${w>=0?'רווח':'הפסד'} ${fmt(Math.abs(w))} שקלים`)})};
+ $('facts').innerHTML=`<span><b>${fmt(n*h/28)}</b> משפחות בשנה</span><span>מחיר למשפחה, כולל מע"מ: <b>${fmt(Math.round(28*p*1.18/10)*10)}</b> ש"ח</span><span><b>${fmt(Math.round(n*h*p/1000)*1000)}</b> ש"ח הכנסה</span><span>איזון: <b>${be===null||be>150?'לא מגיעים':be+' רכבים'}</b></span>`;
+ const vs=Array.from({length:27},(_,i)=>prof(i*2+8,h,p)),hi=Math.max(...vs,0),lo=Math.min(...vs,0),sc=100/((hi-lo)||1),z=hi*sc;$('zero').style.top=z*2.3+'px';
+ $('cb').querySelectorAll('button').forEach((b,i)=>{const w=vs[i],el=b.firstChild;el.style.top=(w>=0?z-w*sc:z)+'%';el.style.height=Math.max(Math.abs(w)*sc,.8)+'%';b.className=w>=0?'p':'';b.setAttribute('aria-pressed',i*2+8===n);b.setAttribute('aria-label',`${i*2+8} רכבים, ${w>=0?'רווח':'הפסד'} ${fmt(Math.abs(w))} שקלים`)})};
 $('scn').addEventListener('click',e=>{const b=e.target.closest('button');if(b){$('d').value=b.dataset.d;calc()}});
-['n','h','p','d'].forEach(i=>$(i).addEventListener('input',calc));$('cb').addEventListener('click',e=>{const b=e.target.closest('button');if(b){$('n').value=b.dataset.n;calc()}});
-$('reset').addEventListener('click',()=>{$('n').value=13;$('h').value=670;$('p').value=100;$('d').value=29000;calc()});calc();
+['n','h','p','d','o'].forEach(i=>$(i).addEventListener('input',calc));$('cb').addEventListener('click',e=>{const b=e.target.closest('button');if(b){$('n').value=b.dataset.n;calc()}});
+$('reset').addEventListener('click',()=>{$('n').value=34;$('h').value=670;$('p').value=100;$('d').value=42000;$('o').value=850000;calc()});calc();
 
 /* risks */
 $('rk').innerHTML=[
 ['הרגולציה תתעכב או תשתנה','תיקון הביטוח עדיין טיוטה, ואין מועד לפרסום סופי. תשובה שלילית על הצי עוצרת את המודל.','לא קונים רכבים ולא שוכרים מגרש לפני תשובות בכתב.'],
 ['התשלום ייחשב תמורה על הדרכה','הרשות עלולה לטעון שהשכרת הרכב היא דרך עקיפה לשלם על לימוד.','חוות דעת משפטית, חשבונית שמפרידה בין הרכיבים, והפרדה מלאה מכל הוראה.'],
-['רישיון השכרה דורש 30 רכבים','לפי צו השכרת הרכב, רישיון ניתן למי שבבעלותו לפחות 30 רכבים. זה יותר מכפול מנקודת האיזון הנמוכה. הצעת חוק ממשלתית מורידה את המינימום ל-5 ומגבילה את גיל הרכב ל-6 שנים, אבל לא מצאנו שהיא אושרה.','שותפות עם חברת השכרה שכבר מחזיקה ברישיון, או בקשת פטור מהמפקח על התעבורה, שהצו מאפשר לו לתת.'],
-['הביקוש לא הוכח','כ-8 בקשות בשנה בכל הארץ, מול כ-300 משפחות שצריך כדי להתאזן. לא ידוע כמה מהפער נובע מחסם הביטוח.','סקר הורים ורשימת המתנה לפני הפיילוט. זה זול ומהיר.'],
+['רישיון השכרה דורש 30 רכבים','לפי צו השכרת הרכב, רישיון ניתן למי שבבעלותו לפחות 30 רכבים. זו השקעה של יותר מ-2 מיליון ש"ח ברכבים בלבד. הצעת חוק ממשלתית מורידה את המינימום ל-5 ומגבילה את גיל הרכב ל-6 שנים, אבל לא מצאנו שהיא אושרה.','שותפות עם חברת השכרה שכבר מחזיקה ברישיון, או בקשת פטור מהמפקח על התעבורה, שהצו מאפשר לו לתת.'],
+['הביקוש לא הוכח','כ-8 בקשות בשנה בכל הארץ, מול כ-550 עד 810 משפחות שצריך כדי להתאזן, תלוי במחיר. לא ידוע כמה מהפער נובע מחסם הביטוח.','סקר הורים ורשימת המתנה לפני הפיילוט. זה זול ומהיר.'],
+['המגרש לא יקבל אישור','הפעלה מסחרית של מגרש תלויה בייעוד הקרקע וברישוי עסק. שכירת שטח זול בלי אישור מתאים יכולה לעצור את הפעילות.','בדיקה ברשות המקומית לפני חתימה על חוזה.'],
+['כולם רוצים את אותן שעות','תלמידים פנויים בעיקר אחר הצהריים ובימי שישי. רכב שעומד בבוקר לא יגיע ל-670 שעות בשנה.','בפיילוט מודדים תפוסה לפי שעה, ובודקים מחיר נמוך יותר לשעות הבוקר.'],
 ['תאונה ברכב לימוד','תלמיד בלי רישיון נוהג לצד הורה שאינו מורה מקצועי. תאונה קשה תפגע באנשים, וגם בעסק.','תדריך בטיחות על הרכב, מסלולי התחלה שקטים, ותנאי ביטוח ברורים לפני ההשכרה הראשונה.']
 ].map((r,i)=>`<details ${i?'':'open'}><summary>${r[0]}</summary><div class="rb"><p><b>הסיכון</b>${r[1]}</p><p><b>מה עושים</b>${r[2]}</p></div></details>`).join('');
 
