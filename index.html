@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ההורה מלמד לנהוג</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="צי רכבי לימוד עם דוושה כפולה, להשכרה לפי שעה, להורים שמלמדים את הילד שלהם לנהוג.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('js')</script>
+<style>
+:root{color-scheme:light;--sun:#ffcf33;--pale:#fff5d1;--road:#20242e;--road2:#2d323f;--ink:#171a22;--soft:#565c6b;--red:#dc2f1b;--blue:#1146c4;--line:#e3dfd2;--ok:#1a8a5a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 Rubik,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(31px,4.6vw,52px);max-width:22ch}
+h3{font-size:21px;line-height:1.25}
+p{margin:0;max-width:62ch;text-wrap:pretty}
+a{color:var(--blue)}
+.wrap{max-width:1160px;margin:0 auto}
+.band{padding:clamp(54px,7.5vw,104px) max(5vw,20px)}
+.lead{font-size:clamp(18px,1.7vw,21px);color:var(--soft);margin-top:14px}
+.src{font-size:14px;color:var(--soft);margin-top:16px;max-width:80ch}
+.dark{background:var(--road);color:#fff}.dark .lead,.dark .src{color:#c3c8d4}.dark a{color:var(--sun)}
+.pale{background:var(--pale)}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}.dark :focus-visible{outline-color:#fff}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#rail{position:fixed;left:14px;top:18px;bottom:18px;width:34px;z-index:9;pointer-events:none;background:var(--road);border-radius:17px;box-shadow:0 0 0 3px #fff}
+#rail::before{content:"";position:absolute;left:16px;top:14px;bottom:14px;border-left:2px dashed #fff8}
+#rail svg{position:absolute;left:6px;top:8px;width:22px;height:40px}
+@media(max-width:1280px){#rail{left:0;right:0;top:0;bottom:auto;width:auto;height:14px;border-radius:0;box-shadow:none}#rail::before{left:0;right:0;top:6px;bottom:auto;border:0;border-top:2px dashed #fff8}#rail svg{width:12px;height:22px;left:auto;right:4px;top:-4px}}
+</style>
+<div id="rail" aria-hidden="true"><svg viewBox="0 0 22 40"><rect x="1" y="1" width="20" height="38" rx="7" fill="#fff"/><path d="M4 26h14l-1.500 6h-11Z M4.500 11h13v-3h-13Z" fill="#20242e"/><rect x="6" y="15" width="10" height="8" rx="2" fill="#dc2f1b"/></svg></div>
+
+<style>
+.hero{background:var(--sun);position:relative;overflow:hidden;padding:clamp(44px,5vw,72px) max(5vw,20px) 0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:28px 56px;align-items:end}
+.hero h1{font-size:clamp(47px,7.4vw,104px);font-weight:900;line-height:.98;letter-spacing:-.01em}
+.hero .lead{color:var(--ink);max-width:44ch;margin-top:20px}
+.by{font-size:15px;margin-top:16px}
+.brake{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;justify-self:center}
+.pedal{width:120px;height:138px;border:0;border-radius:20px 20px 28px 28px;background:repeating-linear-gradient(#20242e 0 13px,#414859 13px 19px);box-shadow:0 14px 0 #0c0e13,0 22px 24px #0003;touch-action:none;user-select:none;-webkit-user-select:none;transition:transform .12s,box-shadow .12s}
+.pedal.on{transform:translateY(11px) scale(.98);box-shadow:0 3px 0 #0c0e13}
+.brake p{font-weight:700;line-height:1.35;max-width:22ch;min-height:2.7em}
+.scene{display:block;width:calc(100% + 2*max(5vw,20px));margin:clamp(10px,2vw,24px) calc(-1*max(5vw,20px)) 0;height:clamp(230px,27vw,390px)}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.brake{flex-direction:row;text-align:start;justify-self:start}.pedal{width:86px;height:92px;flex:none}}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <h1>הילד נוהג. ההורה מלמד.</h1>
+      <p class="lead">צי רכבי לימוד עם דוושה כפולה, במגרש אחד, להשכרה לפי שעה. ההורה מגיע עם הילד, לוקח רכב מוכן ומלמד אותו בעצמו, בהיתר הדרכה אישי.</p>
+      <p class="by"><b>אלמוג מוסקוביץ</b>, דצמבר 2026. רעיון עסקי בשלב בדיקת היתכנות.</p>
+    </div>
+    <div class="brake">
+      <button class="pedal" id="pedal" aria-describedby="ptxt" aria-label="הבלם של ההורה, לחיצה ארוכה עוצרת את הרכב"></button>
+      <p id="ptxt" aria-live="polite">זה הבלם של ההורה. לחצו והחזיקו.</p>
+    </div>
+  </div>
+  <svg class="scene" viewBox="0 0 1440 390" preserveAspectRatio="xMidYMax slice" role="img" aria-label="רכב לימוד לבן עם שלט ל על הגג, נוהג צעיר והורה לצידו">
+    <g id="far"></g><g id="mid"></g>
+    <rect y="286" width="1440" height="104" fill="#20242e"/><rect y="286" width="1440" height="7" fill="#fff"/>
+    <g id="dash"></g>
+    <g id="cones"></g>
+    <ellipse cx="722" cy="337" rx="222" ry="10" fill="#0006"/>
+    <g id="carb" style="transform-origin:720px 330px;transition:transform .35s cubic-bezier(.3,1.6,.5,1)">
+      <path d="M514 304 Q510 250 556 242 L618 233 Q662 172 726 165 L836 165 Q890 168 921 228 L948 238 Q966 246 962 304 Q960 314 946 314 L530 314 Q516 314 514 304Z" fill="#fff"/>
+      <path d="M514 284 H963 V304 Q960 314 946 314 H530 Q516 314 514 304Z" fill="#dc2f1b"/>
+      <path d="M636 231 Q674 183 726 180 L752 180 V231Z M767 180 H834 Q872 183 897 231 H767Z" fill="#bfe3f5"/>
+      <g><path d="M716 231 q2-24 22-24 q14 0 14 14 v10Z" fill="#1146c4"/><circle cx="737" cy="198" r="13" fill="#c98d62"/><path d="M724 197 q0-15 14-15 q13 0 13 14 q-8-8-27 1Z" fill="#5b5f68"/>
+      <path d="M676 231 q2-26 24-26 q18 0 20 26Z" fill="#ffcf33"/><circle cx="698" cy="195" r="13.500" fill="#e3ac80"/><path d="M684 194 q-2-16 15-16 q15 0 13 18 q-3-10-10-10 q-10 2-18 8Z" fill="#3a2417"/><path d="M688 218 L662 214" stroke="#e3ac80" stroke-width="7" stroke-linecap="round"/><path d="M664 202 L656 230" stroke="#20242e" stroke-width="6" stroke-linecap="round"/></g>
+      <path d="M760 180V312 M630 250 V312" stroke="#d9dbe0" stroke-width="3"/><rect x="718" y="246" width="26" height="6" rx="3" fill="#b9bcc4"/><rect x="872" y="246" width="26" height="6" rx="3" fill="#b9bcc4"/>
+      <rect x="752" y="122" width="62" height="42" rx="7" fill="#fff" stroke="#20242e" stroke-width="4"/><text x="783" y="155" text-anchor="middle" font-family="Rubik,Arial" font-weight="900" font-size="35" fill="#dc2f1b">ל</text>
+      <path d="M516 262 q14-12 26-10 q0 16-24 18Z" fill="#ffe89a"/><rect id="blight" x="948" y="250" width="15" height="24" rx="5" fill="#8c1c10"/><circle id="glow" cx="956" cy="262" r="40" fill="#ff3b1f" opacity="0"/>
+      <g class="wh" id="w1"></g><g class="wh" id="w2"></g>
+    </g>
+  </svg>
+</header>
+
+<style>
+.price{display:grid;gap:22px;margin-top:38px}
+.pr{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;align-items:center}
+.pr b{font-size:19px;line-height:1.25}.pr small{display:block;font-weight:400;color:var(--soft);font-size:15px}
+.tr{position:relative;height:74px;background:#f1efe7;border-radius:12px;overflow:hidden}
+.fl{position:absolute;inset-block:0;right:0;border-radius:12px;display:flex;align-items:center;padding-inline:18px;font-weight:800;font-size:clamp(20px,2.7vw,32px);white-space:nowrap;transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
+.js .fl:not(.go){width:0!important}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px);margin-top:clamp(44px,6vw,72px)}
+.why strong{display:block;font-size:clamp(38px,3.9vw,50px);font-weight:900;line-height:1;margin-bottom:12px;white-space:nowrap}
+.why p{color:var(--soft)}
+@media(max-width:760px){.why{grid-template-columns:minmax(0,1fr)}.pr{grid-template-columns:minmax(0,1fr);gap:8px}.tr{height:60px}}
+</style>
+<section class="band" id="problem">
+  <div class="wrap">
+    <h2 class="rv">התקנות מאפשרות להורה ללמד. כמעט אף אחד לא עושה את זה.</h2>
+    <p class="lead rv">משפחות משלמות אלפי שקלים למורה נהיגה. המסלול שבו ההורה מלמד קיים בתקנות, אבל קשה מאוד לממש אותו לבד.</p>
+    <div class="price rv" id="price">
+      <div class="pr"><b>מורה נהיגה<small>מה שמשפחה משלמת</small></b><div class="tr"><div class="fl" style="width:100%;background:var(--road);color:#fff">6,000-6,800 ש"ח</div></div></div>
+      <div class="pr"><b>אצלנו<small>28 שעות רכב, כולל מע"מ</small></b><div class="tr"><div class="fl" style="width:49%;background:var(--sun)">כ-3,300 ש"ח</div></div></div>
+    </div>
+    <p class="src">אצלנו: 28 שעות × 100 ש"ח = 2,800 ש"ח לפני מע"מ, כ-3,300 ש"ח כולל מע"מ של 18%. לא כולל אגרות, טסט וקורס נהיגה מונעת. הערכות ראשוניות שטעונות אימות.</p>
+    <div class="why">
+      <div class="rv"><strong>כ-8</strong><p>בקשות בשנה להיתר כזה הוגשו בממוצע בכל הארץ בשנים 2019-2022. ב-2021 לבדה עברו את הטסט כ-222,000 איש.</p></div>
+      <div class="rv"><strong>3,000-7,500</strong><p>שקלים עולה להתקין דוושה נוספת ברכב הפרטי, בשביל כמה חודשי לימוד.</p></div>
+      <div class="rv"><strong>אין ביטוח</strong><p>הדרכה בנהיגה לא מופיעה היום בשימושים שפוליסת החובה מתירה. זה החסם שמנסים להסיר עכשיו.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.stops{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:44px;background:var(--road);border-radius:20px;padding:76px 8px 18px}
+.stops::before{content:"";position:absolute;inset-inline:26px;top:50px;border-top:4px dashed #fff}
+.stops button{position:relative;background:none;border:0;color:#fff;font-weight:700;font-size:16px;line-height:1.25;padding:10px 6px;min-height:64px;border-radius:12px}
+.stops button::before{content:"";display:block;width:16px;height:16px;border-radius:50%;background:#fff;margin:-50px auto 28px;position:relative;box-shadow:0 0 0 6px var(--road)}
+.stops button[aria-selected=true]{color:var(--sun)}
+#mini{position:absolute;top:16px;width:84px;transform:translateX(50%);transition:right .8s cubic-bezier(.4,.1,.2,1);z-index:2;pointer-events:none}
+.stepbox{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 28px;align-items:center;margin-top:28px;min-height:120px}
+.stepbox .no{font-size:clamp(84px,11vw,140px);font-weight:900;line-height:.85;color:var(--red)}
+.stepbox h3{font-size:clamp(24px,2.8vw,33px);margin-bottom:8px}
+.pay{display:grid;grid-template-columns:1.6fr 1fr;margin-top:clamp(36px,5vw,60px);border-radius:20px;overflow:hidden}
+.pay>div{padding:clamp(22px,3vw,36px)}.pay h3{font-size:26px;margin-bottom:8px}
+@media(max-width:760px){.stops{grid-template-columns:minmax(0,1fr);padding:14px 58px 14px 14px;gap:0}.stops::before{inset:24px 28px 24px auto;border:0;border-right:4px dashed #fff}.stops button{text-align:start;min-height:52px}.stops button::before{position:absolute;margin:0;right:-36px;top:18px}#mini{display:none}.stops button[aria-selected=true]::before{background:var(--sun)}.pay{grid-template-columns:minmax(0,1fr)}.stepbox{gap:8px 18px}}
+</style>
+<section class="band pale" id="how">
+  <div class="wrap">
+    <h2 class="rv">חמש תחנות, ורק הרכב שלנו</h2>
+    <p class="lead rv">לחצו על תחנה כדי להתקדם במסלול.</p>
+    <div class="stops" id="stops" role="tablist" aria-label="שלבי השירות"></div>
+    <div class="stepbox" id="stepbox" role="tabpanel" aria-live="polite"></div>
+    <div class="pay rv">
+      <div style="background:var(--sun)"><h3>על זה משלמים</h3><p>שעת רכב, ביטוח, ומעטפת: אפליקציה, מגרש, תחזוקה ובדיקת מסמכים.</p></div>
+      <div style="background:var(--red);color:#fff"><h3>על זה לעולם לא</h3><p>על ההדרכה עצמה. התקנות אוסרות לתת או לקבל תמורה בעדה.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.reg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,52px);margin-top:40px;align-items:start}
+.car{position:relative;direction:ltr}.car svg{display:block;width:100%;height:auto}
+.hot{position:absolute;transform:translate(-50%,-50%);width:56px;height:44px;border:0;border-radius:22px;background:#fff;color:var(--ink);font-weight:800;font-size:17px;box-shadow:0 3px 12px #0007;transition:background .25s,scale .25s}
+.hot::after{content:"";position:absolute;inset:-5px;border:2px solid #fff;border-radius:27px;opacity:0}
+.js .hot:not(.seen)::after{animation:pu 2.400s infinite}@keyframes pu{0%{opacity:.8;scale:.9}70%,100%{opacity:0;scale:1.35}}
+.hot[aria-pressed=true]{background:var(--sun);scale:1.16}
+.seenn{font-size:15px;color:#c3c8d4;margin-top:14px;text-align:center;direction:rtl;max-width:none}
+.panel{background:#fff;color:var(--ink);border-radius:22px;padding:clamp(20px,2.6vw,32px);min-height:520px;display:flex;flex-direction:column}
+.panel .top{display:flex;align-items:baseline;gap:12px;margin-bottom:14px}
+.panel .top b{font-size:44px;font-weight:900;line-height:1;color:var(--red)}
+.panel h3{font-size:25px}
+.panel h4{margin:16px 0 3px;font-size:16px;font-weight:800}
+.panel p{font-size:16.500px;line-height:1.55}
+.panel .q{background:var(--pale);border-radius:12px;padding:12px 16px;margin-top:18px}.panel .q h4{margin:0 0 3px}
+.panel details{margin-top:16px;font-size:15.500px}.panel summary{cursor:pointer;font-weight:700;color:var(--blue);padding:8px 0}
+.panel details p{font-size:15.500px;color:var(--soft);margin-bottom:6px}
+.nav{display:flex;justify-content:space-between;margin-top:auto;padding-top:20px}
+.nav button{border:2px solid var(--ink);background:none;border-radius:99px;min-height:46px;padding:6px 20px;font-weight:700}
+.nav button:hover{background:var(--ink);color:#fff}
+.def{margin-top:18px;font-size:16px;color:#c3c8d4}.def b{color:#fff}
+@media(max-width:900px){.reg{grid-template-columns:minmax(0,1fr)}.panel{min-height:0}.hot{width:42px;height:36px;font-size:14px}}
+</style>
+<section class="band dark" id="reg">
+  <div class="wrap">
+    <h2 class="rv">כל התקנות, על רכב אחד</h2>
+    <p class="lead rv">שמונה תקנות תעבורה קובעות אם ואיך הורה יכול ללמד. כל אחת יושבת על חלק אחר ברכב. לחצו על מספר כדי להבין מה כתוב, ומה זה אומר לנו.</p>
+    <div class="reg">
+      <div>
+        <div class="car" id="car">
+          <svg viewBox="0 0 760 420" aria-hidden="true">
+            <g fill="#0d0f14"><rect x="118" y="18" width="92" height="30" rx="10"/><rect x="118" y="372" width="92" height="30" rx="10"/><rect x="552" y="18" width="92" height="30" rx="10"/><rect x="552" y="372" width="92" height="30" rx="10"/></g>
+            <path d="M34 210 Q34 74 96 46 Q130 34 230 34 H600 Q690 34 712 74 Q726 110 726 210 Q726 310 712 346 Q690 386 600 386 H230 Q130 386 96 374 Q34 346 34 210Z" fill="#f4f1e8"/>
+            <path d="M230 62 Q206 210 230 358 L284 340 V80Z" fill="#9fcfe6"/><path d="M602 84 L640 66 Q654 210 640 354 L602 336Z" fill="#9fcfe6"/>
+            <rect x="284" y="66" width="318" height="288" rx="22" fill="#4a5164"/>
+            <path d="M60 128 Q86 150 86 176 M60 292 Q86 270 86 244" stroke="#d6d1c2" stroke-width="4" fill="none"/><path d="M40 118 q14-30 34-38 l6 26 q-20 8-32 26Z M40 302 q14 30 34 38 l6-26 q-20-8-32-26Z" fill="#ffe89a"/>
+            <path d="M712 96 q8 24 10 52 h-14 q-2-26-10-44Z M712 324 q8-24 10-52 h-14 q-2 26-10 44Z" fill="#dc2f1b"/>
+            <rect x="284" y="66" width="34" height="288" rx="14" fill="#20242e"/>
+            <rect x="326" y="104" width="20" height="44" rx="5" fill="#ffcf33"/><rect x="326" y="250" width="14" height="24" rx="4" fill="#c8ccd6"/><rect x="326" y="284" width="14" height="30" rx="4" fill="#c8ccd6"/>
+            <g fill="#626a80"><rect x="386" y="86" width="104" height="110" rx="24"/><rect x="386" y="224" width="104" height="110" rx="24"/><rect x="526" y="84" width="62" height="252" rx="22"/></g>
+            <g fill="#343a4a"><rect x="470" y="90" width="26" height="102" rx="12"/><rect x="470" y="228" width="26" height="102" rx="12"/></g>
+            <ellipse cx="434" cy="141" rx="26" ry="43" fill="#5b8bff"/><circle cx="432" cy="141" r="22" fill="#5b5f68"/><path d="M412 134 a21 21 0 0 0 0 14" stroke="#c98d62" stroke-width="7" fill="none"/>
+            <ellipse cx="434" cy="279" rx="25" ry="40" fill="#ffcf33"/><circle cx="432" cy="279" r="21" fill="#3a2417"/><path d="M413 272 a20 20 0 0 0 0 14" stroke="#e3ac80" stroke-width="7" fill="none"/>
+            <path d="M418 247 Q388 246 368 258 M418 311 Q388 312 368 300" stroke="#e3ac80" stroke-width="9" stroke-linecap="round" fill="none"/>
+            <ellipse cx="362" cy="279" rx="9" ry="31" fill="none" stroke="#0d0f14" stroke-width="7"/>
+            <rect x="290" y="190" width="22" height="40" rx="3" fill="#fff"/><path d="M295 198v24 M301 198v24" stroke="#9aa0ae" stroke-width="2"/>
+            <rect x="664" y="176" width="34" height="68" rx="6" fill="#fff" stroke="#20242e" stroke-width="3"/><text x="681" y="222" text-anchor="middle" font-family="Rubik,Arial" font-weight="900" font-size="33" fill="#dc2f1b">ל</text>
+            <path d="M150 168 l34 12 v28 q0 28 -34 44 q-34-16-34-44 v-28Z" fill="#1146c4"/><path d="M134 210 l12 13 l22-26" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <p class="seenn" id="seenn">מבט מלמעלה: התלמיד ליד ההגה, ההורה לצידו עם בלם משלו.</p>
+        <p class="def"><b>נקודת המוצא:</b> תקנה 170 מגדירה "הדרכה" כהוראת נהיגה ברכב מנועי שלא מטעם בית ספר. זה המסלול שבו ההורה פועל.</p>
+      </div>
+      <div class="panel" id="panel" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.tl{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:44px;position:relative}
+.tl::before,.tl::after{content:"";position:absolute;top:19px;height:8px;border-radius:4px}
+.tl::before{inset-inline:0;background:repeating-linear-gradient(90deg,#cfcab9 0 14px,transparent 14px 24px)}
+.tl::after{right:0;width:62%;background:var(--ink)}
+.tl button{background:none;border:0;padding:0 6px;text-align:center;position:relative;z-index:1;min-height:44px}
+.tl i{display:block;width:46px;height:46px;border-radius:50%;margin:0 auto 12px;background:var(--ink);border:6px solid #fff;transition:background .25s,scale .25s}
+.tl .f i{background:#fff;box-shadow:inset 0 0 0 4px #aaa491}
+.tl [aria-selected=true] i{background:var(--red);box-shadow:none;scale:1.2}
+.tl b{display:block;font-size:17px}.tl span{font-size:15px;color:var(--soft);line-height:1.3;display:block}
+.tlbox{background:var(--pale);border-radius:20px;padding:clamp(20px,3vw,34px);margin-top:28px;min-height:150px}.tlbox h3{font-size:25px;margin-bottom:8px}
+.pols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);margin-top:44px}.pols h3{font-size:25px;margin-bottom:8px}
+@media(max-width:760px){.tl{grid-template-columns:minmax(0,1fr);gap:6px}.tl::before{inset:10px 19px 10px auto;width:8px;height:auto;background:repeating-linear-gradient(#cfcab9 0 14px,transparent 14px 24px)}.tl::after{right:19px;top:10px;width:8px;height:58%}.tl button{display:grid;grid-template-columns:46px 1fr;gap:0 14px;text-align:start;padding:0}.tl i{grid-row:1/3;margin:0}.tl b{align-self:end}.pols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="ins">
+  <div class="wrap">
+    <h2 class="rv">למה עכשיו: החסם הביטוחי זז</h2>
+    <p class="lead rv">שנים הביטוח חסם את המסלול. רשות שוק ההון מקדמת תיקון שיוסיף "הדרכה בנהיגה" לשימושים המותרים בפוליסת החובה. התהליך עדיין פתוח. לחצו על כל תחנה.</p>
+    <div class="tl" id="tl" role="tablist" aria-label="שלבי התיקון"></div>
+    <div class="tlbox" id="tlbox" role="tabpanel" aria-live="polite"></div>
+    <div class="pols">
+      <div class="rv"><h3>ביטוח חובה: בתהליך</h3><p>מכסה נפגעי גוף. בלי התיקון אין פוליסה שמתאימה להורה מלמד. לפי דברי ההסבר לטיוטה, משרד התחבורה דורש תעודת ביטוח שמציינת הדרכה כתנאי להיתר.</p></div>
+      <div class="rv"><h3>ביטוח מקיף: מחיר לא ידוע</h3><p>מכסה נזק לרכב. התיקון לא עוסק בו. לימוד נהיגה דורש הרחבה מהמבטח, וכנראה גם תוספת פרמיה. המחיר האמיתי לצי של לומדים הוא אחד המספרים החשובים במודל.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.sim{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(24px,4vw,56px);margin-top:40px;align-items:stretch}
+.qs{display:grid;gap:26px}
+.qs fieldset{border:0;margin:0;padding:0}.qs legend{font-weight:800;font-size:21px;line-height:1.3;padding:0;margin-bottom:6px}
+.qs p{color:var(--soft);font-size:16px;margin-bottom:12px}
+.op{display:flex;flex-wrap:wrap;gap:8px}
+.op button{border:2px solid var(--ink);background:#fff;border-radius:99px;min-height:46px;padding:6px 20px;font-weight:700;transition:background .2s,color .2s}
+.op button[aria-pressed=true]{background:var(--ink);color:#fff}
+.light{background:var(--road);color:#fff;border-radius:24px;padding:28px;display:flex;flex-direction:column;align-items:center;text-align:center;justify-content:center}
+.lamps{display:flex;gap:14px;background:#0d0f14;border-radius:50px;padding:14px;margin-bottom:22px}
+.lamps i{width:58px;height:58px;border-radius:50%;background:#333947;transition:background .4s,box-shadow .4s}
+.lamps .r.on{background:#ff4630;box-shadow:0 0 34px #ff4630aa}.lamps .y.on{background:#ffcf33;box-shadow:0 0 34px #ffcf33aa}.lamps .g.on{background:#35d08a;box-shadow:0 0 34px #35d08aaa}
+.light h3{font-size:28px;margin-bottom:10px}.light p{color:#dfe2ea}
+@media(max-width:860px){.sim{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band pale" id="open">
+  <div class="wrap">
+    <h2 class="rv">שלוש תשובות בכתב, לפני שקל ראשון</h2>
+    <p class="lead rv">אלה השאלות שמכריעות אם יש עסק. שנו את התשובות וראו מה קורה לרמזור.</p>
+    <div class="sim">
+      <div class="qs" id="qs"></div>
+      <div class="light" aria-live="polite"><div class="lamps" aria-hidden="true"><i class="r"></i><i class="y"></i><i class="g"></i></div><h3 id="lh"></h3><p id="lp"></p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.calc{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px);margin-top:40px;align-items:start}
+.sl{margin-bottom:26px}.sl label{display:flex;justify-content:space-between;align-items:baseline;font-weight:700}
+.sl output{font-size:28px;font-weight:900}
+input[type=range]{width:100%;height:44px;accent-color:var(--red);margin:0;cursor:pointer}
+.res{font-size:clamp(46px,6.4vw,82px);font-weight:900;line-height:1;white-space:nowrap}
+.res.neg{color:var(--red)}.res.pos{color:var(--ok)}
+.resl{font-weight:700;margin-bottom:6px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 32px;margin:18px 0 26px}.facts b{font-size:22px}
+.cb{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;height:230px}
+.cb button{position:relative;background:none;border:0;padding:0;height:100%}
+.cb i{position:absolute;inset-inline:0;border-radius:4px;background:#c9c4b4;transition:top .3s,height .3s,background .2s}
+.cb .p i{background:#8fcdb0}.cb button[aria-pressed=true] i{background:var(--red)}.cb .p[aria-pressed=true] i{background:var(--ok)}
+.cb em{position:absolute;bottom:-26px;inset-inline:0;font-style:normal;font-size:13px;text-align:center;color:var(--soft)}
+.cb [aria-pressed=true] em{color:var(--ink);font-weight:800;font-size:15px}
+.cw{position:relative;padding-bottom:30px}.zero{transition:top .3s;position:absolute;inset-inline:0;border-top:2px solid var(--ink)}
+.reset{border:0;background:none;text-decoration:underline;font-weight:700;padding:10px 0;min-height:44px}
+.pilot{display:flex;flex-wrap:wrap;align-items:center;gap:12px 40px;background:var(--sun);border-radius:20px;padding:clamp(22px,3vw,36px);margin-top:clamp(40px,5vw,60px)}
+.pilot b{font-size:clamp(25px,5vw,60px);font-weight:900;line-height:1;white-space:nowrap}
+@media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}}@media(max-width:520px){.cb{gap:2px}.cb button:nth-child(even) em{display:none}}
+</style>
+<section class="band" id="money">
+  <div class="wrap">
+    <h2 class="rv">כמה רכבים צריך כדי שזה יעבוד</h2>
+    <p class="lead rv">בהנחות הבסיס, 13 רכבים וכ-300 משפחות בשנה מכסים את ההוצאות. רווח סביר מתחיל ב-16-17 רכבים וכ-400 משפחות. הזיזו ובדקו.</p>
+    <div class="calc">
+      <div>
+        <div class="sl"><label for="n"><span>רכבים בצי</span><output id="on"></output></label><input type="range" id="n" min="6" max="24" value="13"></div>
+        <div class="sl"><label for="h"><span>שעות השכרה לרכב בשנה</span><output id="oh"></output></label><input type="range" id="h" min="400" max="1000" step="10" value="670"></div>
+        <div class="sl"><label for="p"><span>מחיר לשעה, לפני מע"מ</span><output id="op"></output></label><input type="range" id="p" min="80" max="140" step="5" value="100"></div>
+        <button class="reset" id="reset">חזרה להנחות הבסיס</button>
+      </div>
+      <div>
+        <p class="resl" id="resl"></p><p class="res" id="res"></p>
+        <div class="facts" id="facts"></div>
+        <div class="cw"><div class="cb" id="cb" role="group" aria-label="רווח שנתי לפי מספר רכבים"></div><div class="zero" id="zero"></div></div>
+        <p class="src">רווח או הפסד שנתי לפי מספר רכבים. לפני מימון ומס.</p>
+      </div>
+    </div>
+    <p class="src">הנחות: הכנסה של כ-67,000 ש"ח לרכב בשנה, תרומה של כ-38,000 ש"ח אחרי עלויות ישירות (כלומר כ-29,000 ש"ח עלות ישירה לרכב), ותקורה של כ-475,000 ש"ח בשנה לצוות מלא: מנהל ושני עובדים. במחשבון העלות הישירה קבועה לכל רכב, גם כשמשנים שעות. כל המספרים לפני מע"מ, הערכות ראשוניות שטעונות אימות.</p>
+    <div class="pilot rv"><b>500,000-750,000 ש"ח</b><p>עלות פיילוט של 12 חודשים. הטווח תלוי במבנה הצוות, ובבחירה בין רכישת רכבים לליסינג.</p></div>
+  </div>
+</section>
+
+<style>
+.risks{margin-top:34px;border-top:2px solid #fff4}
+.risks details{border-bottom:2px solid #fff4}
+.risks summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) 34px;gap:16px;align-items:center;padding:20px 0;font-size:clamp(20px,2.4vw,28px);font-weight:800;line-height:1.25}
+.risks summary::-webkit-details-marker{display:none}
+.risks summary::after{content:"+";font-size:36px;line-height:1;text-align:center;color:var(--sun)}.risks [open] summary::after{content:"−"}
+.rb{display:grid;grid-template-columns:1fr 1fr;gap:16px 48px;padding:0 0 26px;color:#dfe2ea}.rb b{color:var(--sun);display:block}
+@media(max-width:700px){.rb{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band dark" id="risks">
+  <div class="wrap">
+    <h2 class="rv">הסיכונים, בגלוי</h2>
+    <div class="risks" id="rk"></div>
+  </div>
+</section>
+
+<style>
+.prt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(26px,4vw,52px);margin-top:40px}
+.prt svg{width:104px;height:104px;display:block;margin-bottom:18px}.prt h3{font-size:27px;margin-bottom:12px}
+.prt p+p{margin-top:12px}.prt b{display:block}
+.end{background:var(--sun);text-align:center}.end h2{max-width:20ch;margin:0 auto}.end p{margin:18px auto 0;font-size:19px}
+footer{padding:36px max(5vw,20px) 60px;font-size:14.500px;color:var(--soft)}footer ul{padding-inline-start:20px;margin:8px 0 18px}footer li{margin:4px 0}
+@media(max-width:760px){.prt{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="partners">
+  <div class="wrap">
+    <h2 class="rv">שלושה שותפים שיכולים לקצר את הדרך</h2>
+    <p class="lead rv">שותפויות לבחינה. עוד לא נסגר דבר.</p>
+    <div class="prt">
+      <div class="rv"><svg viewBox="0 0 104 104"><circle cx="52" cy="52" r="52" fill="#ffcf33"/><path d="M52 20l28 10v22q0 24-28 36q-28-12-28-36V30Z" fill="#1146c4"/><path d="M39 53l10 11l18-22" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>חברת ביטוח</h3><p><b>מה היא מביאה</b>פוליסה שמתאימה לצי של לומדים, ומחיר אמיתי במקום הערכה.</p><p><b>מה יוצא לה</b>כניסה מוקדמת לשימוש חדש בפוליסת החובה, וקשר עם נהגים צעירים והוריהם.</p></div>
+      <div class="rv"><svg viewBox="0 0 104 104"><circle cx="52" cy="52" r="52" fill="#ffcf33"/><path d="M18 64q0-14 12-15l8-1q8-15 20-15h8q12 0 18 15q6 2 6 16v4H18Z" fill="#dc2f1b"/><path d="M43 47q6-8 14-8v8Z M61 39h4q8 0 12 8H61Z" fill="#fff"/><circle cx="35" cy="69" r="9" fill="#20242e"/><circle cx="73" cy="69" r="9" fill="#20242e"/></svg><h3>חברת השכרת רכב</h3><p><b>מה היא מביאה</b>רכבים, תחזוקה, ניסיון בתפעול ורישוי קיים להשכרה.</p><p><b>מה יוצא לה</b>שימוש חדש בצי, וביקוש לפי שעה מקהל שלא פוגשים בדלפק ההשכרה.</p></div>
+      <div class="rv"><svg viewBox="0 0 104 104"><circle cx="52" cy="52" r="52" fill="#ffcf33"/><rect x="26" y="26" width="52" height="52" rx="9" fill="#fff" stroke="#20242e" stroke-width="5"/><text x="52" y="68" text-anchor="middle" font-family="Rubik,Arial" font-weight="900" font-size="46" fill="#dc2f1b">ל</text></svg><h3>בית ספר לנהיגה</h3><p><b>מה הוא מביא</b>ידע מקצועי, שיעורי השלמה עם מורה מוסמך והכנה לטסט.</p><p><b>מה יוצא לו</b>תלמידים שמגיעים אחרי תרגול עם ההורים, ומסלול משולב במקום תחרות.</p></div>
+    </div>
+  </div>
+</section>
+<section class="band end"><h2>קודם תשובות בכתב. אחר כך פיילוט. אחר כך צי.</h2><p><b>אלמוג מוסקוביץ</b></p></section>
+<footer><div class="wrap">
+  <b>מקורות</b>
+  <ul>
+    <li><a href="https://he.wikisource.org/wiki/תקנות_התעבורה">תקנות התעבורה, תשכ"א-1961</a>, תקנות 170 ו-255 עד 262, ויקיטקסט. נוסח לא רשמי.</li>
+    <li><a href="https://fs.knesset.gov.il/globaldocs/MMM/3913efe8-40c6-ed11-8155-005056aac6c3/2_3913efe8-40c6-ed11-8155-005056aac6c3_11_20207.pdf">מרכז המחקר והמידע של הכנסת, לימודי נהיגה: מבט משווה</a>, עמוד 5, הערה 10.</li>
+    <li><a href="https://www.gov.il/BlobFolder/dynamiccollectorresultitem/notice-2025-05/he/Regulation_spmbi_13_3_2025_draft_pdf.pdf">רשות שוק ההון, טיוטת התיקון הראשונה</a>, מרץ 2025. התחילה המוצעת מופיעה בה.</li>
+    <li><a href="https://www.gov.il/BlobFolder/reports/report_0015/he/regulation_plan_26_1.pdf">רשות שוק ההון, תכנית אסדרה 2026</a>, וכן <a href="https://www.gov.il/BlobFolder/reports/guide_0013/he/regulation_plan_25_1.pdf">תכנית 2025</a>.</li>
+    <li><a href="https://umbraco-api.hcsra.co.il/media/hpedpwbt/%D7%93%D7%95%D7%97-%D7%A8%D7%91%D7%A2%D7%95%D7%9F-2-%D7%9C%D7%A9%D7%A0%D7%AA-2026.pdf">דוח רבעון שני 2026 של חברת ביטוח</a>, סעיף 2.1.4, על הטיוטה השנייה מ-24 ביוני 2026.</li>
+    <li><a href="https://www.auto.co.il/articles/car-news/local-news/137986/">auto.co.il, מרץ 2025</a>: עלות התקנת דוושה, דרישות הרכב והביטוח המקיף.</li>
+    <li><a href="https://www.kolzchut.org.il/he/מבחן_נהיגה_מעשי_(טסט)_לרכב_פרטי">כל-זכות, מבחן נהיגה מעשי</a>: דרישת 28 השיעורים.</li>
+    <li><a href="https://www.gov.il/he/service/application-license-renta-company-self-car-driving">משרד התחבורה, רישיון לחברות להשכרת רכב לנהיגה עצמית</a>.</li>
+  </ul>
+  <p>העמוד מתאר רעיון בבדיקה. הוא לא ייעוץ משפטי ולא הצעה להשקעה. נכון לדצמבר 2026.</p>
+</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),motion=document.documentElement.classList.contains('js'),fmt=n=>Math.round(n).toLocaleString('en-US');
+
+/* hero scene */
+let tree=(x,s)=>`<g transform="translate(${x} 286) scale(${s})"><rect x="-5" y="-50" width="10" height="50" fill="#8a5a2b"/><circle cy="-76" r="36" fill="#e0a800"/><circle cx="20" cy="-58" r="24" fill="#efb91a"/></g>`;
+let far='',mid='',dash='',cones='';
+for(let k=0;k<2;k++){const o=k*1440-1440;
+ [[0,150,96],[104,110,132],[222,190,84],[430,120,150],[556,170,104],[760,130,124],[898,210,78],[1124,110,140],[1240,170,100]].forEach(([x,w,h])=>{far+=`<rect x="${o+x}" y="${286-h}" width="${w}" height="${h}" fill="#f2bb14"/>`;for(let i=16;i<w-20;i+=30)for(let j=18;j<h-20;j+=30)far+=`<rect x="${o+x+i}" y="${286-h+j}" width="12" height="14" fill="#ffdf73"/>`});
+ [120,380,690,1010,1290].forEach((x,i)=>mid+=tree(o+x,.8+i%3*.22));
+ for(let x=0;x<1440;x+=120)dash+=`<rect x="${o+x}" y="352" width="66" height="8" rx="3" fill="#fff"/>`;
+ [80,440,800,1160].forEach(x=>cones+=`<g transform="translate(${o+x} 376)"><path d="M-9-40h18l9 40h-36Z" fill="#dc2f1b"/><path d="M-12-26h24l3 12h-30Z" fill="#fff"/><rect x="-24" y="-3" width="48" height="7" rx="3" fill="#dc2f1b"/></g>`);}
+$('far').innerHTML=far;$('mid').innerHTML=mid;$('dash').innerHTML=dash;$('cones').innerHTML=cones;
+const wheel=x=>`<circle cx="${x}" cy="310" r="30" fill="#14161c"/><circle cx="${x}" cy="310" r="17" fill="#d9dbe0"/><path d="M${x} 295v30M${x-15} 310h30M${x-10} 300l20 20M${x+10} 300l-20 20" stroke="#7d8290" stroke-width="3"/>`;
+$('w1').innerHTML=wheel(606);$('w2').innerHTML=wheel(878);
+let off=0,sp=motion?5:0,braking=false,rot=0,vis=true;
+const paint=()=>{$('far').setAttribute('transform',`translate(${off*.15%1440} 0)`);$('mid').setAttribute('transform',`translate(${off*.45%1440} 0)`);$('dash').setAttribute('transform',`translate(${off%1440} 0)`);$('cones').setAttribute('transform',`translate(${off*1.1%1440} 0)`);$('w1').setAttribute('transform',`rotate(${-rot} 606 310)`);$('w2').setAttribute('transform',`rotate(${-rot} 878 310)`)};
+paint();
+const loop=()=>{if(vis){sp+=((braking?0:5)-sp)*(braking?.09:.025);if(sp<.03)sp=0;off+=sp;rot+=sp*1.9;paint()}requestAnimationFrame(loop)};if(motion)loop();
+new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(document.querySelector('.scene'));
+const brk=on=>{if(on===braking)return;braking=on;$('pedal').classList.toggle('on',on);$('blight').setAttribute('fill',on?'#ff3b1f':'#8c1c10');$('glow').setAttribute('opacity',on?.35:0);$('carb').style.transform=on&&motion?'rotate(-1.300deg)':'';$('ptxt').textContent=on?'עצרתם. הילד בהגה, והשליטה גם אצלכם.':'זה הבלם של ההורה. לחצו והחזיקו.'};
+const pd=$('pedal');pd.addEventListener('pointerdown',e=>{try{pd.setPointerCapture(e.pointerId)}catch(_){}brk(true)});['pointerup','pointercancel','blur'].forEach(v=>pd.addEventListener(v,()=>brk(false)));
+pd.addEventListener('contextmenu',e=>e.preventDefault());pd.addEventListener('keydown',e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();brk(true)}});pd.addEventListener('keyup',()=>brk(false));
+
+/* tabs helper */
+const tabs=(el,items,html,show)=>{el.innerHTML=items.map((s,i)=>`<button role="tab" data-i="${i}" ${s.f?'class="f"':''}>${html(s,i)}</button>`).join('')+(el.dataset.x||'');
+ const go=(i,f)=>{el.querySelectorAll('button').forEach((b,j)=>{b.setAttribute('aria-selected',i===j);b.tabIndex=i===j?0:-1;if(f&&i===j)b.focus()});show(i)};
+ el.addEventListener('click',e=>{const b=e.target.closest('button');if(b)go(+b.dataset.i)});
+ el.addEventListener('keydown',e=>{const d={ArrowLeft:1,ArrowDown:1,ArrowRight:-1,ArrowUp:-1}[e.key];if(d){e.preventDefault();const c=[...el.querySelectorAll('button')].findIndex(b=>b.tabIndex===0);go((c+d+items.length)%items.length,true)}});return go};
+
+/* steps */
+const steps=[
+['מוציאים היתר','ההורה מוציא היתר הדרכה אישי','ההיתר ניתן להורה על ידי רשות הרישוי, לפי תנאים שמפורטים בהמשך. בלעדיו לא יוצאים לדרך.'],
+['מזמינים רכב','בוחרים שעה באפליקציה','ההורה מזמין רכב לפי שעה, כמו כל שירות השכרה. לפני ההזמנה הראשונה בודקים שההיתר בתוקף.'],
+['מגיעים למגרש','ההורה והילד מגיעים ברכב הפרטי','הרכב המשפחתי נשאר בחניה. אין צורך להתקין בו שום דבר.'],
+['לומדים','ההורה מלמד, הילד נוהג','רכב מוכן: דוושה כפולה, סימון וביטוח. מי שמלמד הוא ההורה בלבד.'],
+['מחזירים','מחזירים ומשלמים על הרכב','החיוב הוא על השעות שבהן הרכב היה אצל המשפחה. הרכב מוכן למשפחה הבאה.']];
+$('stops').dataset.x='<svg id="mini" viewBox="500 110 480 235" aria-hidden="true"><path d="M514 304 Q510 250 556 242 L618 233 Q662 172 726 165 L836 165 Q890 168 921 228 L948 238 Q966 246 962 304 L946 314 H530Z" fill="#fff"/><path d="M636 231 Q674 183 726 180 L752 180 V231Z M767 180 H834 Q872 183 897 231 H767Z" fill="#7fb6d3"/><rect x="746" y="112" width="74" height="52" rx="7" fill="#dc2f1b"/><path d="M513 284H963V314H515Z" fill="#dc2f1b"/><circle cx="606" cy="310" r="32" fill="#0d0f14" stroke="#fff" stroke-width="5"/><circle cx="878" cy="310" r="32" fill="#0d0f14" stroke="#fff" stroke-width="5"/></svg>';
+tabs($('stops'),steps,s=>s[0],i=>{$('mini').style.right=(10+i*20)+'%';$('stepbox').innerHTML=`<div class="no" aria-hidden="true">${i+1}</div><div><h3>${steps[i][1]}</h3><p>${steps[i][2]}</p></div>`})(0);
+
+/* regulations */
+const R=[
+{n:255,x:39.5,y:50,t:'היתר להדרכה',o:['(א) לא ידריך אדם בנהיגה אלא לפי היתר לכך מאת רשות הרישוי ובהתאם לתנאי ההיתר.','(ב) בעל היתר יחזיק אותו ברשותו בשעת ההדרכה ברכב.'],s:'בלי היתר אישי מרשות הרישוי אסור ללמד. המסמך חייב להיות אצל ההורה בזמן השיעור.',u:'ההיתר שייך להורה. אנחנו בודקים שהוא בתוקף לפני שמוסרים רכב.',q:'האם ההיתר נקשר לרכב מסוים, או שאפשר להחיל אותו על כמה רכבים או על צי שלם? זו השאלה הקריטית ביותר במודל.'},
+{n:256,x:62,y:15,t:'מי רשאי ללמד',o:['(א) לא יינתן לאדם היתר הדרכה, ולא ידריך אדם, אם בשלוש השנים שקדמו להדרכה נפסל מהחזיק רשיון נהיגה, או הורשע על עבירת תעבורה או על עבירה אחרת הנובעת מנהיגת רכב ושגרמה לתאונת דרכים שבה נחבל אדם או ניזוק רכוש.','(ב) לא יינתן לאדם היתר הדרכה, ולא ידריך אדם, אלא בסוג הרכב שיש לו רשיון עליו ושבו נהג למעשה במשך שלוש השנים שקדמו להדרכה והיה לו רשיון נהיגה לרכב כזה באותה תקופה.'],s:'צריך שלוש שנים של רישיון ונהיגה בפועל באותו סוג רכב. בלי פסילה, ובלי הרשעה בעבירה שגרמה לתאונה.',u:'בדיקת זכאות קצרה כבר בהרשמה, כדי שמשפחה תדע מראש אם המסלול פתוח לה.',q:'לפי פרסומים על נוהל משרד הרישוי יש תנאים נוספים: קרבה מדרגה ראשונה, קורס נהיגה מונעת, והצהרה שההורה לא קיבל היתר אחר בשנה האחרונה. צריך לקבל את הנוהל העדכני.'},
+{n:257,x:44.5,y:20,t:'ציוד מיוחד ברכב',o:['רשות הרישוי רשאית, בין היתר, לדרוש התקנת ציוד ומיתקנים מיוחדים ברכב שעליו מבוקש ההיתר.'],s:'הרשות יכולה לדרוש התקנות ברכב. המוכרת מכולן היא דוושת בלם נוספת להורה.',u:'זה לב השירות. במקום שכל משפחה תתקין דוושה ברכב שלה, היא מקבלת רכב שכבר מותאם ומאושר.',q:'הדרישות שפורסמו כוללות נפח מנוע של 1,150 סמ"ק לפחות ואורך של 3.85 מטר לפחות. האם רכב חשמלי יתקבל, ומי מאשר את ההתקנה?'},
+{n:258,x:19.7,y:29,t:'ביטוח הרכב',o:['לא ידריך אדם בנהיגה אלא ברכב שקיים עליו ביטוח, להנחת דעת רשות הרישוי, שתקופת תקפו היא כתקופת תקפו של היתר ההדרכה.'],s:'חייבים ביטוח שמקובל על הרשות, ותקופת הביטוח צריכה להתאים לתקופת ההיתר.',u:'הביטוח באחריות החברה ונכלל במחיר השעה. ההורה לא צריך לחפש פוליסה.',q:'איך מתאימים פוליסה שנתית של צי להיתרים אישיים שמתחילים ונגמרים במועדים שונים?'},
+{n:259,x:66,y:42,t:'גיל המדריך',o:['לא ידריך אדם בנהיגה אלא אם מלאו לו 21 שנה.'],s:'מי שמלמד חייב להיות בן 21 לפחות.',u:'אצל הורים זה כמעט אף פעם לא חסם. התנאי רלוונטי בעיקר אם אח או אחות גדולים ירצו ללמד.',q:'אין שאלה פתוחה בתקנה הזו.'},
+{n:260,x:76,y:62,t:'תמורה בעד הדרכה',o:['(א) לא ידרוש אדם ולא יקבל, לא יתן ולא יציע שכר או תמורה אחרת בעד הדרכה.','(ב) על אף האמור בתקנת משנה (א) רשאית רשות הרישוי, לפי שיקול דעתה, להרשות למורה מוסמך, במקרה מסוים, לקבל שכר או תמורה אחרת בעד הדרכה.'],s:'אסור לשלם על ההדרכה ואסור לקבל עליה כסף. החריג היחיד הוא מורה מוסמך, באישור הרשות.',u:'זה הקו האדום שלנו. החשבונית כוללת רכב, ביטוח ומעטפת. אף עובד שלנו לא מלמד, לא יושב ברכב ולא נותן הנחיות נהיגה.',q:'האם הרשות עלולה לראות בתשלום על הרכב תמורה עקיפה בעד הדרכה? נדרשת חוות דעת משפטית.'},
+{n:261,x:89.6,y:29,t:'סימון הרכב',o:['(א) רשות הרישוי רשאית, בהודעה שתפורסם ברשומות, לקבוע סימני היכר מיוחדים לרכב המשמש לצרכי הדרכה בנהיגה וכן את מידת הסימנים, צבעם, צורתם, מקומם ואופן ציונם על הרכב.','(ב) קבעה רשות הרישוי סימני היכר כאמור, חייב המדריך לסמן את הרכב לזמן ההדרכה כאמור; לא ינהג אדם ברכב המסומן כאמור אלא בזמן שמדריכים בו.'],s:'הרשות יכולה לקבוע סימון לרכב. אם נקבע, הוא חייב להופיע בזמן השיעור, ואסור לנסוע איתו כשלא מלמדים.',u:'סימון נשלף. כשעובד מזיז רכב או לוקח אותו לטיפול, הסימון יורד.',q:'איזה סימון נקבע בפועל להדרכה פרטית?'},
+{n:262,x:62,y:86,t:'למידה אצל מדריך',o:['לא ילמד אדם נהיגה אצל מדריך שלא נתמלאו בו הוראות סימן זה.'],s:'האחריות חלה גם על התלמיד. אסור לו ללמוד אצל מי שלא עומד בכל התנאים.',u:'בדיקת מסמכים לפני כל השכרה מגינה גם על הילד, לא רק על ההורה.',q:'אין שאלה פתוחה בתקנה הזו.'}];
+const seen=new Set();$('car').insertAdjacentHTML('beforeend',R.map((r,i)=>`<button class="hot" data-i="${i}" style="left:${r.x}%;top:${r.y}%" aria-label="תקנה ${r.n}, ${r.t}">${r.n}</button>`).join(''));
+const reg=(i,user)=>{const r=R[i];seen.add(i);$('car').querySelectorAll('.hot').forEach((b,j)=>{b.setAttribute('aria-pressed',i===j);b.classList.toggle('seen',seen.has(j))});
+ $('panel').innerHTML=`<div class="top"><b>${r.n}</b><h3>${r.t}</h3></div><h4 style="margin-top:0">במילים פשוטות</h4><p>${r.s}</p><h4>מה זה אומר לנו</h4><p>${r.u}</p><div class="q"><h4>מה עוד פתוח</h4><p>${r.q}</p></div><details><summary>הנוסח המלא של התקנה</summary>${r.o.map(x=>`<p>${x}</p>`).join('')}</details><div class="nav"><button data-d="-1">הקודמת</button><button data-d="1">הבאה</button></div>`;
+ if(user)$('seenn').textContent=seen.size===8?'עברתם על כל שמונה התקנות.':`ראיתם ${seen.size} מתוך 8 תקנות`};
+let cur=0;reg(0);$('car').addEventListener('click',e=>{const b=e.target.closest('.hot');if(b){reg(cur=+b.dataset.i,true);if(innerWidth<=900)$('panel').scrollIntoView({behavior:motion?'smooth':'auto',block:'nearest'})}});
+$('panel').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(b){const d=b.dataset.d;reg(cur=(cur+ +d+8)%8,true);$('panel').querySelector(`[data-d="${d}"]`).focus({preventScroll:true})}});
+
+/* insurance timeline */
+const T=[
+['סוף 2024','נכנס לתכנית','הרשות מכניסה את הנושא לתכנית העבודה','תכנית האסדרה של רשות שוק ההון ל-2025, מ-31 בדצמבר 2024, קובעת שהדרכה בנהיגה לא מופיעה בשימושים המותרים, ולכן אי אפשר לבטח אותה. המטרה שהוגדרה: להוסיף אותה.'],
+['מרץ 2025','טיוטה ראשונה','טיוטה ראשונה לתיקון','הטיוטה מסווגת הדרכה של הורה כשימוש פרטי, כי אין בה תשלום. היא מכסה תלמיד שמלווה בבעל היתר, וגם את הטסט של מי שלמד כך. היא לא מתייחסת לצי רכבים.'],
+['סוף 2025','שוב בתכנית','הנושא נשאר בתכנית ל-2026','הרשות חוזרת וכוללת את התיקון בתכנית האסדרה ל-2026. סימן שהמהלך חי, וגם שהוא לוקח זמן.'],
+['יוני 2026','טיוטה שנייה','טיוטה שנייה, 24 ביוני 2026','כוללת התאמות נוסח, הוראות על שימוש להדרכה בנהיגה וחובת כיסוי של המבטח. זה השלב האחרון שמצאנו פרסום עליו.'],
+['פתוח','פרסום סופי','הפרסום הסופי עוד לפנינו','לא מצאנו פרסום סופי נכון לדצמבר 2026, ואין מועד ידוע. עד אז המסלול תקוע בפועל, ואנחנו לא משקיעים.',1],
+['3 חודשים אחרי','כניסה לתוקף','כניסה לתוקף','לפי הטיוטה הראשונה, התיקון ייכנס לתוקף שלושה חודשים אחרי הפרסום הסופי. זה חלון הזמן להיערכות.',1]].map(a=>Object.assign(a,{f:a[4]}));
+tabs($('tl'),T,s=>`<i></i><b>${s[0]}</b><span>${s[1]}</span>`,i=>$('tlbox').innerHTML=`<h3>${T[i][2]}</h3><p>${T[i][3]}</p>`)(3);
+
+/* decision light */
+const Q=[
+['היתר אחד, כמה רכבים?','האם היתר הדרכה יכול לחול על כמה רכבים או על צי שלם. הגורם: רשות הרישוי.',['עוד לא יודעים','כן','לא']],
+['כמה עולה ביטוח מקיף לרכבי לומדים?','מחיר אמיתי, בהצעה כתובה. הגורם: חברות הביטוח.',['עוד לא יודעים','בתוך התמחור','יקר מהתמחור']],
+['האם שעות עם הורה נספרות לטסט?','הכללים מדברים על 28 שיעורים לפחות אצל מורה מוסמך. צריך תשובה איך זה חל על מי שלמד אצל הורה. הגורם: רשות הרישוי.',['עוד לא יודעים','כן','לא']]];
+const A=[0,0,0];$('qs').innerHTML=Q.map((q,i)=>`<fieldset><legend>${q[0]}</legend><p>${q[1]}</p><div class="op">${q[2].map((o,j)=>`<button data-q="${i}" data-a="${j}" aria-pressed="${!j}">${o}</button>`).join('')}</div></fieldset>`).join('');
+const light=()=>{let r;
+ if(A[0]===2)r=['r','המודל נעצר','אם כל היתר קשור לרכב אחד, משפחה לא יכולה לעלות על כל רכב פנוי בצי. צריך מבנה אחר, למשל רכב קבוע לכל משפחה, ולבדוק אותו מחדש.'];
+ else if(A[2]===2)r=['y','החיסכון למשפחה קטן','משפחה תצטרך גם שיעורים אצל מורה. אפשר לבחון מסלול משולב עם בית ספר לנהיגה, עם תמחור אחר.'];
+ else if(A[1]===2)r=['y','מחשבים מחדש','כל תוספת לביטוח יורדת ישר מהתרומה. תוספת של 10,000 ש"ח לרכב בשנה מעלה את נקודת האיזון מ-13 ל-17 רכבים.'];
+ else if(A.includes(0))r=['y',A.some(Boolean)?'עוד לא':'אנחנו כאן היום','ממתינים לתשובות בכתב. עד אז בודקים, ולא משקיעים.'];
+ else r=['g','אפשר לצאת לפיילוט','שלוש התשובות חיוביות. יוצאים לפיילוט של 12 חודשים, אחרי שתיקון הביטוח נכנס לתוקף.'];
+ document.querySelectorAll('.lamps i').forEach(i=>i.classList.toggle('on',i.classList.contains(r[0])));$('lh').textContent=r[1];$('lp').textContent=r[2]};
+light();$('qs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;A[b.dataset.q]=+b.dataset.a;b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));light()});
+
+/* calculator */
+const DIR=29000,OV=475000,prof=(n,h,p)=>n*(h*p-DIR)-OV;
+$('cb').innerHTML=Array.from({length:19},(_,i)=>`<button data-n="${i+6}"><i></i><em>${i+6}</em></button>`).join('');
+const calc=()=>{const n=+$('n').value,h=+$('h').value,p=+$('p').value,v=prof(n,h,p),c=h*p-DIR,be=c>0?Math.ceil(OV/c):null;
+ $('on').textContent=n;$('oh').textContent=h;$('op').textContent=p+' ש"ח';
+ $('resl').textContent=v>=0?'רווח שנתי משוער':'הפסד שנתי משוער';$('res').textContent=Math.abs(v)>=500?fmt(Math.round(Math.abs(v)/1000)*1000)+' ש"ח':'מאוזן';$('res').className='res '+(v>=0?'pos':'neg');
+ $('facts').innerHTML=`<span><b>${fmt(n*h/28)}</b> משפחות בשנה</span><span><b>${fmt(Math.round(n*h*p/1000)*1000)}</b> ש"ח הכנסה</span><span>איזון: <b>${be===null||be>99?'לא מגיעים':be+' רכבים'}</b></span>`;
+ const vs=Array.from({length:19},(_,i)=>prof(i+6,h,p)),hi=Math.max(...vs,0),lo=Math.min(...vs,0),sc=100/((hi-lo)||1),z=hi*sc;$('zero').style.top=z*2.3+'px';
+ $('cb').querySelectorAll('button').forEach((b,i)=>{const w=vs[i],el=b.firstChild;el.style.top=(w>=0?z-w*sc:z)+'%';el.style.height=Math.max(Math.abs(w)*sc,.8)+'%';b.className=w>=0?'p':'';b.setAttribute('aria-pressed',i+6===n);b.setAttribute('aria-label',`${i+6} רכבים, ${w>=0?'רווח':'הפסד'} ${fmt(Math.abs(w))} שקלים`)})};
+['n','h','p'].forEach(i=>$(i).addEventListener('input',calc));$('cb').addEventListener('click',e=>{const b=e.target.closest('button');if(b){$('n').value=b.dataset.n;calc()}});
+$('reset').addEventListener('click',()=>{$('n').value=13;$('h').value=670;$('p').value=100;calc()});calc();
+
+/* risks */
+$('rk').innerHTML=[
+['הרגולציה תתעכב או תשתנה','תיקון הביטוח עדיין טיוטה, ואין מועד לפרסום סופי. תשובה שלילית על הצי עוצרת את המודל.','לא קונים רכבים ולא שוכרים מגרש לפני תשובות בכתב.'],
+['התשלום ייחשב תמורה על הדרכה','הרשות עלולה לטעון שהשכרת הרכב היא דרך עקיפה לשלם על לימוד.','חוות דעת משפטית, חשבונית שמפרידה בין הרכיבים, והפרדה מלאה מכל הוראה.'],
+['יידרש רישיון השכרה','למשרד התחבורה יש רישיון ייעודי לחברות להשכרת רכב לנהיגה עצמית. צריך לברר אם הוא חל עלינו, ומה המשמעות של נוהג שעוד אין לו רישיון.','בירור מול המשרד, ובמקביל בחינת שותפות עם חברת השכרה שכבר מחזיקה ברישיון.'],
+['הביקוש לא הוכח','כ-8 בקשות בשנה בכל הארץ, מול כ-300 משפחות שצריך כדי להתאזן. לא ידוע כמה מהפער נובע מחסם הביטוח.','סקר הורים ורשימת המתנה לפני הפיילוט. זה זול ומהיר.'],
+['תאונה ברכב לימוד','תלמיד בלי רישיון נוהג לצד הורה שאינו מורה מקצועי. תאונה קשה תפגע באנשים, וגם בעסק.','תדריך בטיחות על הרכב, מסלולי התחלה שקטים, ותנאי ביטוח ברורים לפני ההשכרה הראשונה.']
+].map((r,i)=>`<details ${i?'':'open'}><summary>${r[0]}</summary><div class="rb"><p><b>הסיכון</b>${r[1]}</p><p><b>מה עושים</b>${r[2]}</p></div></details>`).join('');
+
+/* reveal + rail */
+const rev=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('.fl').forEach(f=>f.classList.add('go'));rev.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(e=>rev.observe(e));
+const rail=$('rail').firstElementChild,onS=()=>{const d=document.documentElement,k=Math.min(1,scrollY/(d.scrollHeight-innerHeight||1)),r=$('rail');rail.style.transform=innerWidth>1280?`translateY(${k*(r.clientHeight-56)}px) rotate(180deg)`:`translateX(${-k*(r.clientWidth-20)}px) rotate(-90deg)`};
+addEventListener('scroll',onS,{passive:true});addEventListener('resize',onS);onS();
+}
+</script>
+</body>
+</html>
